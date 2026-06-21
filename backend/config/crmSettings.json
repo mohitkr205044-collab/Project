@@ -1,0 +1,8 @@
+{
+  "systemName": "ApexCRM Enterprise",
+  "companyName": "Apex Solutions Corp",
+  "currency": "USD",
+  "allowUserRegistration": true,
+  "leadAutoAssignment": false,
+  "themeColor": "indigo"
+}
